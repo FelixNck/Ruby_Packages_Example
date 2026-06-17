@@ -28,9 +28,6 @@ The app represents a *Ruby Method of the Day* platform:
 ├── db/                     # db Migrations
 ├── lib/
 │   └── packages/           # Backend logic divided into packages
-│       ├── methods/        # Package: Ruby method data & selection logic
-│       ├── classes/        # Package: Ruby class definitions
-└──     └── ...             # Further domain packages
 ```
 
 ## Tech Stack
