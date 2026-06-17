@@ -1,0 +1,20 @@
+metadata:
+  description:
+    'Domain layer of the ruby_method_storage package. Handles the actual business logic without any regard to the
+    persistence.'
+
+enforce_dependencies: strict
+dependencies:
+  - lib/packages/core
+
+enforce_visibility: true
+visible_to:
+  - lib/packages/ruby_method_storage
+
+enforce_privacy: strict
+public_path: '/'
+
+enforce_folder_privacy: strict
+
+enforce_layers: strict
+layer: context/domain

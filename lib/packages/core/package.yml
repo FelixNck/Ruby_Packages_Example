@@ -1,0 +1,12 @@
+metadata:
+  description: 'Package containing core behavior and configuration of the entire application'
+
+enforce_dependencies: strict
+
+enforce_privacy: strict
+public_path: 'public'
+
+enforce_folder_privacy: false
+
+enforce_layers: strict
+layer: core

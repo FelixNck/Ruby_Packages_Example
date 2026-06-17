@@ -1,0 +1,16 @@
+metadata:
+  description: 'Provides logic for managing and displaying Ruby methods and classes.'
+
+enforce_dependencies: strict
+dependencies:
+  - lib/packages/core
+  - lib/packages/ruby_method_storage/domain
+  - lib/packages/ruby_method_storage/infrastructure
+
+enforce_privacy: strict
+public_path: 'public'
+
+enforce_folder_privacy: strict
+
+enforce_layers: strict
+layer: context

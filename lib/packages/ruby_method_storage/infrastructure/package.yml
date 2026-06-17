@@ -1,0 +1,18 @@
+metadata:
+  description: 'Infrastructure layer of the ruby_method_storage package. Handles persistence and external data access.'
+
+enforce_dependencies: strict
+dependencies:
+  - lib/packages/core
+
+enforce_visibility: true
+visible_to:
+  - lib/packages/ruby_method_storage
+
+enforce_privacy: strict
+public_path: '/'
+
+enforce_folder_privacy: strict
+
+enforce_layers: strict
+layer: context/infrastructure
